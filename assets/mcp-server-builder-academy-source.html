@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024, initial-scale=1">
+<title>MCP Server Builder — Academy thumbnail source</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    display: grid;
+    place-items: center;
+    background: #101B2D;
+    color: #F4F7FB;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    width: 904px; height: 904px; position: relative; overflow: hidden;
+    border: 1px solid rgba(244,247,251,.11); border-radius: 56px;
+    background: linear-gradient(145deg, #15263D 0%, #101B2D 66%, #0D192A 100%);
+    display: grid; grid-template-columns: 300px 1fr; align-items: center; gap: 50px; padding: 72px;
+  }
+  .rule { position: absolute; left: 72px; top: 72px; width: 74px; height: 7px; border-radius: 8px; background: #51D6C2; }
+  .mark { width: 270px; height: 270px; filter: drop-shadow(0 26px 42px rgba(0,0,0,.25)); }
+  .title { margin: 0; font-size: 71px; line-height: .98; font-weight: 760; letter-spacing: -3.6px; text-transform: uppercase; }
+  .title span { display:block; white-space:nowrap; }
+  .title span:last-child { color: #51D6C2; margin-top: 13px; }
+  .accent { position:absolute; width: 7px; height: 520px; right: 0; top: 192px; background: linear-gradient(180deg, transparent, rgba(81,214,194,.7), transparent); }
+</style>
+</head>
+<body>
+  <main>
+    <div class="rule"></div>
+    <img class="mark" src="mcp-server-builder-icon.svg" alt="">
+    <h1 class="title"><span>MCP SERVER</span><span>BUILDER</span></h1>
+    <div class="accent"></div>
+  </main>
+</body>
+</html>
